@@ -20,3 +20,16 @@
 <img width="830" height="498" alt="image" src="https://github.com/user-attachments/assets/2a26ed4e-141e-4ff0-866d-49a90a4c1614" />
 
 # 8. Show employees with a commission percentage.
+<img width="991" height="711" alt="image" src="https://github.com/user-attachments/assets/4c873694-a6c3-4e90-91bb-6ef465341358" />
+
+# 9. Get employees without a manager.
+<img width="861" height="312" alt="image" src="https://github.com/user-attachments/assets/3d9d78ba-e98a-4c52-a829-5b183839c5a3" />
+
+# 10. Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total Salary = Salary +HRA-PF.
+<img width="890" height="842" alt="image" src="https://github.com/user-attachments/assets/17fb5b2a-38c5-43e5-82d0-86685ab5d831" />
+
+# 11. Select the employees whose last name start with ‘L’.
+<img width="902" height="905" alt="image" src="https://github.com/user-attachments/assets/ccff22bd-a67c-4ba7-870f-2b85b817a43f" />
+
+# 12. Select job IDs from employees table.
+<img width="470" height="592" alt="image" src="https://github.com/user-attachments/assets/0a1672fe-8a55-4547-a19c-19941098d9a1" />
