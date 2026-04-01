@@ -33,3 +33,27 @@
 
 # 12. Select job IDs from employees table.
 <img width="470" height="592" alt="image" src="https://github.com/user-attachments/assets/0a1672fe-8a55-4547-a19c-19941098d9a1" />
+
+# 13. Find the employees in department 50.
+<img width="775" height="603" alt="image" src="https://github.com/user-attachments/assets/84f0e1c3-6a4b-4c98-a6e9-7193e149a173" />
+
+# 14. List employees with first names starting with 'A'.
+<img width="862" height="602" alt="image" src="https://github.com/user-attachments/assets/62745e8c-a2c4-44dc-873f-a5bfad7bce74" />
+
+# 15. Find employees whose names contain the letter 'e'.
+<img width="871" height="722" alt="image" src="https://github.com/user-attachments/assets/11eab245-f966-4872-b0f1-c3aad49c1c43" />
+
+# 16. Display employees having First Name start with ‘P’ and working in department 80.
+<img width="893" height="607" alt="image" src="https://github.com/user-attachments/assets/6cb063da-9ed8-42dc-9309-8b95d4ec9e0a" />
+
+# 17. Show the full name (first + last name) of each employee.
+<img width="773" height="737" alt="image" src="https://github.com/user-attachments/assets/6bf41c33-c560-4cc0-b6e8-fb268434d4f1" />
+
+# 18. List employees where the salary is between 3000 and 6000.
+<img width="882" height="742" alt="image" src="https://github.com/user-attachments/assets/28a086d6-879a-4c28-a19d-37197e1987e1" />
+
+# 19. Show the employee’s first name who receive a commission.
+<img width="793" height="743" alt="image" src="https://github.com/user-attachments/assets/a724221b-f017-44ad-82de-24e82481ce15" />
+
+# 20. List employees who don’t receive a commission.
+<img width="782" height="733" alt="image" src="https://github.com/user-attachments/assets/2461595c-2dcb-4b02-bbcc-09a8a03bf338" />
